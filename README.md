@@ -28,7 +28,7 @@ Dentro de la carpeta scripts no hubio cambios.
 Variables definidas en .env:
 * PORT=3000
 * NODE_ENV=development
-* MONGODB_URI = "mongodb+srv://marianoubaid_db_user:QyzX6y3ffyNuBDYl@cluster0.9qb9hpr.mongodb.net/reservas_salas_u9"
+* MONGODB_URI = "mongodb+srv://marianoubaid_db_user:QyzX6y3ffyNuBDYl@cluster0.9qb9hpr.mongodb.net/reservas_salas_u7"
 
 Confirmación del uso de Atlas Free:
 npm run comprobar
